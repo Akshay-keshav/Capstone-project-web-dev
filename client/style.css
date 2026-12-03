@@ -514,3 +514,14 @@ footer .brand small { color:#f5d4d8; }
   .productinfo h3 { font-size:12px; }
 }
 .auth-orbit { font-size:clamp(6rem,17vw,14rem); line-height:1; display:block; text-align:center; color:#f8d4ba; text-shadow:0 18px 45px #8d365d55; margin:1rem auto; }
+
+/* Keep complete product photographs visible inside their existing cards. */
+.productpic img, .category img, .detailimage, .thumbs img,
+.heroart .hero-main-art img, .heroart .hero-mini-art img,
+.cartrow img, .orderitem img, .tableproduct img {
+  object-fit: contain;
+  background: #faece4;
+}
+.productpic img, .category img { padding: 12px; }
+.detailimage { padding: 16px; }
+.heroart .hero-main-art img, .heroart .hero-mini-art img { padding: 8px; }
